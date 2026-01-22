@@ -1,0 +1,8 @@
+{
+  "name": "智习书童作业助手",
+  "description": "An AI-powered mobile application for teachers to digitize homework assignments using voice or photos, with automatic mapping to textbook knowledge bases and time estimation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
